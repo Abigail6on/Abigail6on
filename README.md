@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ellen
+# 👋 Hi, I'm Yilin
 
 💡 Data Analyst | Product-minded | Ex-Software Developer  
 📍 Based in Ottawa, Canada  
@@ -21,6 +21,12 @@ I enjoy turning complex data into clear insights and building end-to-end solutio
 
 ## 🏢 Professional Experience
 
+### 🐦 Nordkestrel (Software Studio) — Co-founder & Product Development Manager
+*Mar 2026 – Present · Ottawa, ON*
+- Co-founded an Ottawa-based software studio delivering web applications for businesses across Canada
+- Lead product development end-to-end: requirements, design, build, and delivery
+- Built and shipped multiple client-facing web applications
+
 ### Altus Group (Real Estate Technology)
 - Built and maintained data pipelines for real estate platforms (multifamily, residential, etc.)
 - Developed dashboards using Tableau & Power BI to support business insights
@@ -28,7 +34,6 @@ I enjoy turning complex data into clear insights and building end-to-end solutio
 - Collaborated with stakeholders and customer managers to improve product features
 - Used tools like Argus Enterprise for real estate data analysis
 - Contributed to both frontend and backend development
-
 ---
 
 ## 📊 Featured Projects
